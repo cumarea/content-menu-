@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #2d1b2e 0%, #3d1f42 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #e8e8e8;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #b8b8b8;
+            margin-bottom: 50px;
+            font-size: 0.95em;
+        }
+        
+        .menu-section {
+            background: rgba(255, 20, 147, 0.08);
+            border: 1px solid rgba(255, 20, 147, 0.3);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .menu-section:hover {
+            border-color: rgba(255, 20, 147, 0.6);
+            background: rgba(255, 20, 147, 0.12);
+            box-shadow: 0 8px 32px rgba(255, 20, 147, 0.15);
+        }
+        
+        .section-title {
+            font-size: 1.6em;
+            color: #ff1493;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: #ff1493;
+            border-radius: 2px;
+        }
+        
+        .service-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .service-item {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px 20px;
+            border-left: 3px solid #ff1493;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+        }
+        
+        .service-item:hover {
+            background: rgba(255, 20, 147, 0.08);
+            transform: translateX(5px);
+        }
+        
+        .service-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .service-name {
+            font-weight: 600;
+            color: #fff;
+            font-size: 1.05em;
+            margin-bottom: 5px;
+            flex: 1;
+        }
+        
+        .service-price {
+            color: #ff1493;
+            font-weight: 700;
+            font-size: 1.1em;
+            white-space: nowrap;
+        }
+        
+        .service-description {
+            color: #c8c8c8;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        
+        .pricing-note {
+            color: #999;
+            font-size: 0.85em;
+            margin-top: 8px;
+            font-style: italic;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 20, 147, 0.2);
+            color: #888;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .menu-section {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 1.3em;
+            }
+            
+            .service-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .service-price {
+                margin-top: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Content Menu</h1>
+        <p class="subtitle">Custom experiences tailored for you</p>
+        
+        <!-- Custom Content Section -->
+        <div class="menu-section">
+            <div class="section-title">Custom Content</div>
+            <div class="service-list">
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Custom Photos</div>
+                        <div class="service-price">$15 each</div>
+                    </div>
+                    <div class="service-description">Personalized photos made specifically for you. Request specific scenarios, outfits, settings, or poses.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Custom Videos</div>
+                        <div class="service-price">$30-60</div>
+                    </div>
+                    <div class="service-description">Custom video content tailored to your desires. Full flexibility on length, content, and specific requests.</div>
+                    <div class="pricing-note">Price varies by length & content</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Sexting Sessions</div>
+                        <div class="service-price">$30/hr</div>
+                    </div>
+                    <div class="service-description">Hot, personalized sexting with custom photos and videos included. Real-time interaction and responses.</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pre-Made Content Section -->
+        <div class="menu-section">
+            <div class="section-title">Pre-Made Content Library</div>
+            <div class="service-list">
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Individual Photos</div>
+                        <div class="service-price">$5 each</div>
+                    </div>
+                    <div class="service-description">Purchase individual photos from existing library. Mix and match from available collections.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Individual Videos</div>
+                        <div class="service-price">$10-25</div>
+                    </div>
+                    <div class="service-description">Purchase individual videos from existing library. Price varies by length.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Photo Bundle</div>
+                        <div class="service-price">$20</div>
+                    </div>
+                    <div class="service-description">5-pack of curated photos. Get variety at a discounted rate.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Video Bundle</div>
+                        <div class="service-price">$40</div>
+                    </div>
+                    <div class="service-description">3-pack of videos. Save compared to individual purchases.</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- GFE Section -->
+        <div class="menu-section">
+            <div class="section-title">Girlfriend Experience (GFE)</div>
+            <div class="service-list">
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">All-Day Texting</div>
+                        <div class="service-price">$60/day</div>
+                    </div>
+                    <div class="service-description">Ongoing text conversations throughout the day. Real replies, genuine interactions, and your undivided attention.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Photo & Messaging Combo</div>
+                        <div class="service-price">$80/day</div>
+                    </div>
+                    <div class="service-description">Constant texting paired with regular photos sent throughout the day. Feel the connection with consistent communication and visuals.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Premium GFE Package</div>
+                        <div class="service-price">$120/day</div>
+                    </div>
+                    <div class="service-description">All-day texting, regular photos, video messages, and personalized check-ins. The full girlfriend experience.</div>
+                </div>
+            </div>
+        <!-- Package Deals Section -->
+        <div class="menu-section">
+            <div class="section-title">✨ Package Deals (Save More)</div>
+            <div class="service-list">
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Custom Content + Texting</div>
+                        <div class="service-price">$150</div>
+                    </div>
+                    <div class="service-description">3 custom photos + 2 days of all-day texting. Perfect intro to personalized service.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Sexting Weekend</div>
+                        <div class="service-price">$150</div>
+                    </div>
+                    <div class="service-description">5 hours of sexting sessions across the weekend + 3 custom photos/videos of your choice.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Week of GFE</div>
+                        <div class="service-price">$350</div>
+                    </div>
+                    <div class="service-description">7 days of photo & messaging combo GFE. Daily pics + all-day texting. Build real connection.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Custom Fantasy Week</div>
+                        <div class="service-price">$400</div>
+                    </div>
+                    <div class="service-description">7 days of premium GFE + 5 custom photos + 2 custom videos. Ultimate personalized experience.</div>
+                </div>
+                <div class="service-item">
+                    <div class="service-header">
+                        <div class="service-name">Lover Package (Monthly)</div>
+                        <div class="service-price">$1,200</div>
+                    </div>
+                    <div class="service-description">20 days of premium GFE + 15 custom photos + 4 custom videos + priority access for sexting sessions.</div>
+                    <div class="pricing-note">Biggest savings! Worth $1,600+ if purchased separately</div>
+                </div>
+            </div>
+        </div>
+        
+            <p>💕 All content is for 18+ subscribers only</p>
+            <p style="margin-top: 15px; font-size: 0.9em;">Interested in custom content or have a special request? DM me to discuss pricing & availability</p>
+            <p style="margin-top: 10px; font-size: 0.85em; color: #999;">Payment via Youpay, CashApp, or Fansly/OnlyFans accepted</p>
+        </div>
+    </div>
+</body>
+</html>
